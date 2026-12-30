@@ -670,6 +670,50 @@ body {
   margin-top: 20px;
 }
 
+/* ===== つくり手 ===== */
+.creators {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-top: 88px;
+}
+
+.creator {
+  border-top: 1px solid rgba(196, 168, 130, 0.4);
+  padding-top: 28px;
+}
+
+.creator .profile-titles {
+  margin-bottom: 20px;
+}
+
+.creator-works {
+  list-style: none;
+  margin: 20px 0;
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(212, 200, 184, 0.85);
+  line-height: 2;
+}
+
+.creator-works li + li {
+  margin-top: 8px;
+}
+
+.creator-link {
+  font-size: 12px;
+  color: #C4A882;
+  margin-right: 20px;
+}
+
+@media (max-width: 768px) {
+  .creators {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    margin-top: 64px;
+  }
+}
+
 /* ===== WORK ===== */
 .work {
   background: #0B1123;
@@ -1325,6 +1369,8 @@ body {
     <ul class="work-facts">
       <li><span class="label">上演</span>2027年9月（予定）</li>
       <li><span class="label">会場</span>ルート・シアター（豊島区）</li>
+      <li><span class="label">演出</span>髙山拓海</li>
+      <li><span class="label">脚本</span>西瓜すいか</li>
       <li><span class="label">原案</span>公珠子（KUMIKO）</li>
     </ul>
   </div>
@@ -1365,6 +1411,36 @@ body {
           <p>その<wbr>思いから、<wbr>人が<wbr>新しい<wbr>物語を<wbr>紡ぎ始める<wbr>姿を<wbr>舞台<wbr>作品と<wbr>して<wbr>届ける、<br>デメテル プロジェクトを<wbr>立ち上げる。</p>
           <p>な<wbr>お「公珠子」と<wbr>いう<wbr>名前には、<wbr>「公<wbr>（<wbr>ひらかれた<wbr>場）」<wbr>「珠<wbr>（時間を<wbr>かけて<wbr>育まれる<wbr>真実）」<wbr>「子<wbr>（それを<wbr>運ぶ存在）」と<wbr>いう<wbr>意味を<wbr>重ねている。<br>人の<wbr>内奥で<wbr>育まれた<wbr>一粒の<wbr>真実を、<wbr>社会と<wbr>いう<wbr>ひらかれた<wbr>場に<wbr>届けたい。<wbr>そんな<wbr>思いを<wbr>込めた<wbr>名前である。</p>
         </div>
+      </div>
+    </div>
+    <div class="creators fade-in">
+      <div class="creator">
+        <h3 class="profile-name">髙山拓海</h3>
+        <p class="profile-titles">演出<br>演劇創作団体<wbr>ロマングラス 主宰</p>
+        <div class="profile-text">
+          <p>劇作家、<wbr>演出家、<wbr>俳優。<wbr>日本大学<wbr>芸術学部<wbr>演劇学科<wbr>劇作コース<wbr>卒業。<wbr>『だから、<wbr>ゴミ穴で<wbr>怪獣を』で、<wbr>佐藤佐吉賞2023 <wbr>優秀演出賞・<wbr>優秀音響賞を<wbr>受賞。<wbr>最低限の<wbr>舞台美術と、<wbr>俳優の<wbr>肉声と<wbr>身体に<wbr>よって<wbr>情景を<wbr>深める<wbr>演出を<wbr>追求している。</p>
+        </div>
+        <ul class="creator-works">
+          <li>『それは、<wbr>レモンと<wbr>白昼夢』<wbr>（2022年）<wbr>作・演出</li>
+          <li>『だから、<wbr>ゴミ穴で<wbr>怪獣を』<wbr>（2023年）<wbr>作・演出</li>
+          <li>『まわれサクラ、<wbr>再びの<wbr>春へ』<wbr>（2026年）<wbr>作・演出</li>
+          <li>『泥棒と<wbr>キツネと<wbr>ある夜と』<wbr>（2026年）<wbr>作・演出</li>
+        </ul>
+        <a class="creator-link" href="https://romangurasu.wixsite.com/my-site-2" target="_blank" rel="noopener">公式サイト →</a><a class="creator-link" href="https://x.com/roman_gurasu" target="_blank" rel="noopener">X →</a>
+      </div>
+      <div class="creator">
+        <h3 class="profile-name">西瓜すいか</h3>
+        <p class="profile-titles">脚本<br>HisshigumiProject 所属</p>
+        <div class="profile-text">
+          <p>脚本家。<wbr>日本劇作家協会<wbr>会員。<wbr>「ひとは<wbr>すべて、<wbr>自分の<wbr>ものがたりを<wbr>作れる」を<wbr>信条に、<wbr>約30年に<wbr>わたり<wbr>脚本を<wbr>書き続けてきた。<wbr>ミュージカルや<wbr>小説原作の<wbr>舞台で、<wbr>人物の<wbr>「声」を、<wbr>役者が<wbr>演じる<wbr>言葉に<wbr>して<wbr>届けている。</p>
+        </div>
+        <ul class="creator-works">
+          <li>ミュージカル<wbr>『本好きの<wbr>下剋上』<wbr>（2024年・2026年）<wbr>脚本・作詞</li>
+          <li>舞台<wbr>『淡海乃海』<wbr>シリーズ<wbr>（2020〜2024年）<wbr>4作連続で<wbr>脚本</li>
+          <li>ひとときの舞台<wbr>『チャーリー』<wbr>（2024年）<wbr>脚本</li>
+          <li>声劇和楽団<wbr>『源氏物語<wbr>〜陽光の姫 夕闇の君〜』<wbr>（2016年、<wbr>サントリーホール<wbr>30周年<wbr>記念事業<wbr>参加作品）<wbr>脚本</li>
+        </ul>
+        <a class="creator-link" href="https://nishiurisuika.wordpress.com/" target="_blank" rel="noopener">公式サイト →</a>
       </div>
     </div>
   </div>
